@@ -41,6 +41,8 @@ dist/
 # -------- DVC: data and model binaries ---------
 # Git only stores the small .dvc pointer files, not the actual data
 data/raw/*
+!/data/raw/*.dvc
+!/data/raw/.gitignore
 data/processed/*
 models/*
 
