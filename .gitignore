@@ -1,0 +1,59 @@
+# ------- Python -------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# -------- Virtual environment --------
+.venv/
+venv/
+env/
+ENV/
+
+# -------- Environment variables --------
+.env
+
+# -------- Jupter --------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -------- IDEs --------
+.vscode/
+.idea/
+*.code-workspace
+
+# -------- OS clutter --------
+.DS_Store
+Thumbs.db
+
+# -------- Testing & coverage ---------
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# -------- Build artifacts ---------
+build/
+dist/
+*.egg-info/
+
+# -------- DVC: data and model binaries ---------
+# Git only stores the small .dvc pointer files, not the actual data
+data/raw/*
+data/processed/*
+models/*
+
+# Keep the placeholder files so Git tracks the folders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# ------- Evidently reports (generated output) ---------
+reports/*.html
+reports/*.json
+
+# -------- Logs --------
+*.log
+logs/
+
